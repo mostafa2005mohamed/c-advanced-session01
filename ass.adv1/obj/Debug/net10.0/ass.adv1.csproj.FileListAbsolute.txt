@@ -1,0 +1,15 @@
+D:\back end.net\ass.adv1\ass.adv1\bin\Debug\net10.0\ass.adv1.exe
+D:\back end.net\ass.adv1\ass.adv1\bin\Debug\net10.0\ass.adv1.deps.json
+D:\back end.net\ass.adv1\ass.adv1\bin\Debug\net10.0\ass.adv1.runtimeconfig.json
+D:\back end.net\ass.adv1\ass.adv1\bin\Debug\net10.0\ass.adv1.dll
+D:\back end.net\ass.adv1\ass.adv1\bin\Debug\net10.0\ass.adv1.pdb
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.GeneratedMSBuildEditorConfig.editorconfig
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.AssemblyInfoInputs.cache
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.AssemblyInfo.cs
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.csproj.CoreCompileInputs.cache
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.dll
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\refint\ass.adv1.dll
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.pdb
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.genruntimeconfig.cache
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ref\ass.adv1.dll
+D:\back end.net\ass.adv1\ass.adv1\obj\Debug\net10.0\ass.adv1.csproj.Up2Date

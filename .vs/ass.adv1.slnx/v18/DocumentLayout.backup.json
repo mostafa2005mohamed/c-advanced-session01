@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\back end.net\\ass.adv1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\mystruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\mystruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\pair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\pair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|d:\\back end.net\\ass.adv1\\ass.adv1\\container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403D8865-C9F7-4CFF-8C11-C6A6AAE7AF5B}|ass.adv1\\ass.adv1.csproj|solutionrelative:ass.adv1\\container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Factory.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\Factory.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\Factory.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\Factory.cs",
+              "RelativeToolTip": "ass.adv1\\Factory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:28:51.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyClass.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\MyClass.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\MyClass.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\MyClass.cs",
+              "RelativeToolTip": "ass.adv1\\MyClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:28:13.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyStruct.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\MyStruct.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\MyStruct.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\MyStruct.cs",
+              "RelativeToolTip": "ass.adv1\\MyStruct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:27:29.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\IRepository.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\IRepository.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\IRepository.cs",
+              "RelativeToolTip": "ass.adv1\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:26:39.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pair.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\Pair.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\Pair.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\Pair.cs",
+              "RelativeToolTip": "ass.adv1\\Pair.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:25:43.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Container.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\Container.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\Container.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\Container.cs",
+              "RelativeToolTip": "ass.adv1\\Container.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:24:54.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\back end.net\\ass.adv1\\ass.adv1\\Program.cs",
+              "RelativeDocumentMoniker": "ass.adv1\\Program.cs",
+              "ToolTip": "D:\\back end.net\\ass.adv1\\ass.adv1\\Program.cs",
+              "RelativeToolTip": "ass.adv1\\Program.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAFsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:21:58.188Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
